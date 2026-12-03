@@ -278,7 +278,7 @@ function ring() {
   const hold = (ms) => { holdUntil = performance.now() + ms; };
   const show = (i) => {
     if (i === front) return; front = i; const li = items[i];
-    detail.innerHTML = `<h3>${li.querySelector('h3').textContent}</h3><p class="kind">${li.querySelector('.kind').textContent}</p><p>${li.querySelector('p:last-child').textContent}</p>`;
+    detail.innerHTML = `<h3>${li.querySelector('h3').textContent}</h3><p class="kind">${li.querySelector('.kind').textContent}</p><p>${li.querySelector('p:last-child').innerHTML}</p>`;
     dots.forEach((d, k) => { d.classList.toggle('on', k === i); d.setAttribute('aria-selected', String(k === i)); });
   };
   canvas.addEventListener('pointerenter', () => { hover = true; });
