@@ -401,7 +401,7 @@ function proofDepth() {
 async function stackFly() {
   const canvas = $('.stack-canvas'); if (!canvas) return;
   // official full-color logos (lobehub icons, assets/icons/*.png): drawn as-is, no recoloring
-  const TOOLS = ['claude-code', 'chatgpt', 'opencode', 'hermes', 'gemini', 'obsidian', 'n8n', 'cloudflare', 'github', 'google-workspace'];
+  const TOOLS = ['claude-code', 'chatgpt', 'antigravity', 'opencode', 'hermes', 'gemini', 'obsidian', 'n8n', 'cloudflare', 'github', 'google-workspace'];
   const r = renderer(canvas), scene = new THREE.Scene();
   const cam = new THREE.PerspectiveCamera(38, 1, 0.1, 50); cam.position.set(0, 0, 8.2);
   scene.add(new THREE.AmbientLight(0xffffff, 1.1));

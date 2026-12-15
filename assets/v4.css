@@ -718,3 +718,23 @@ html{scroll-snap-type:y proximity}
 /* build links: quiet until hover */
 .build-detail a.bl{color:var(--muted,#9C988E);text-decoration:underline;text-decoration-color:rgba(255,90,31,.35);text-underline-offset:3px;transition:color .2s,text-decoration-color .2s}
 .build-detail a.bl:hover,.build-detail a.bl:focus-visible{color:var(--acc);text-decoration-color:currentColor}
+
+/* HERO v14: flush header/hero edges, calmer handle line, quiet proof strip, cleaner glow falloff */
+@media (min-width:1101px){
+  .top .wrap.top-in{max-width:min(1440px,calc(100vw - 64px))}
+  .top.pill .top-in::before{inset:0}
+  .hero{padding-top:0;min-height:0}
+  .hero .hero-in{min-height:min(calc(100svh - 64px),820px)}
+  .hero-copy{padding-block:clamp(32px,5vh,64px) clamp(36px,5vh,64px)}
+  .hero .portrait{height:min(78svh,720px)}
+}
+.handle{margin-top:20px;color:var(--muted)}
+.handle .hw{color:var(--ink)}
+.hero .lede{margin-top:16px;max-width:46ch}
+.hero .cta{margin-top:26px}
+.hero-proof{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font:500 .78rem/1.4 "Public Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.hero-proof b{color:var(--ink);font-weight:600}
+.hero-proof span{color:var(--acc);font-weight:700}
+.hero .portrait::before{background:radial-gradient(closest-side,rgba(255,112,56,.92) 0%,rgba(255,90,31,.58) 34%,rgba(255,90,31,.16) 62%,transparent 100%)}
+.hero .portrait img{-webkit-mask-image:linear-gradient(to bottom,#000 86%,transparent 100%);mask-image:linear-gradient(to bottom,#000 86%,transparent 100%)}
+.buddy{left:67%;top:17%}
